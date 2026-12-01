@@ -25,12 +25,10 @@ public class UI_Loading : MonoBehaviour
             GameLogger.Log(operation.progress);
 
             if (operation.progress >= 0.9f)
-            {
-                operation.allowSceneActivation = true;
-                yield break;
             }
 
-            yield return null;
-        }
+        yield return null;
     }
+
 }
+}
